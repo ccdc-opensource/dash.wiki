@@ -15,7 +15,7 @@ Expected profile R-factor
 Where (N -P +C) = (number of observations) - (number of parameters) +
 (number of constraints).
 
-<img src="dash-media/image138.png" width="400" hight="300" />
+<img src="dash-media/image138.png" width="300" hight="200" />
 
 Profile χ<sup>2</sup>
 
