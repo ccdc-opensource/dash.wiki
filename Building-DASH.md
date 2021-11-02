@@ -42,7 +42,9 @@ The following powershell snippet will run the install target, thus installing al
 
 ### Creating an installer
 
-The following powershell snippet will run the package target, thus creating a compressed archive and an executable installer under the bld directory
+The following powershell snippet will run the package target, thus creating:
+* a compressed archive under the bld\_CPack_Packages\win32\7Z directory
+* an executable MSI installer under the bld\_CPack_Packages\win32\WIX directory
 
 `& "C:\Program Files\CMake\bin\cmake.exe" --build bld --target package`
 
