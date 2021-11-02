@@ -5,9 +5,6 @@
 Figures of merit for the Pawley fit to the profile:
 
 <img src="dash-media/image136.png" width="400" hight="300" />
-<p align="left">
-  <img src="dash-media/image136.png"  width="400" hight="300">
-  </p>
 
 Weighted profile R-factor
 
@@ -18,13 +15,13 @@ Expected profile R-factor
 Where (N -P +C) = (number of observations) - (number of parameters) +
 (number of constraints).
 
-<img src="dash-media/image138.png" />
+<img src="dash-media/image138.png" width="400" hight="300" />
 
 Profile χ<sup>2</sup>
 
 ## Figures of merit for the Simulated Annealing Run
 
-<img src="dash-media/image139.png" />
+<img src="dash-media/image139.png" width="400" hight="300" />
 
 χ<sup>2</sup> for the integrated intensities
 
@@ -34,7 +31,7 @@ matrix from the Pawley refinement, c is the scale factor and
 F<sub>h,k</sub> is the calculated structure factor from the current
 trial structure.
 
-<img src="dash-media/image140.png" />
+<img src="dash-media/image140.png" width="400" hight="300" />
 
 Profile χ<sup>2</sup>
 
