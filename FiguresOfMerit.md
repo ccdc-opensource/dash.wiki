@@ -4,7 +4,7 @@
 
 Figures of merit for the Pawley fit to the profile:
 
-<img src="dash-media/image136.png" />
+<img src="dash-media/image136.png style="width:2.26806in;height:1.72431in" />
 
 Weighted profile R-factor
 
