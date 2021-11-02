@@ -33,3 +33,7 @@
 * [Tutorial 4: Handling a Structure in Which There is a Space Group Ambiguity](https://github.com/ccdc-opensource/dash/wiki/Tutorial04)
 * [Tutorial 5: Dealing with Two Molecules in the Asymmetric Unit](https://github.com/ccdc-opensource/dash/wiki/Tutorial05)
 * [Tutorial 6: Solving the Structure of an Inorganic Compound](https://github.com/ccdc-opensource/dash/wiki/Tutorial06)
+
+# Developing DASH
+
+* [Building DASH](https://github.com/ccdc-opensource/dash/wiki/Building-DASH)
