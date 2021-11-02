@@ -21,7 +21,7 @@ Profile χ<sup>2</sup>
 
 ## Figures of merit for the Simulated Annealing Run
 
-<img src="dash-media/image139.png" width="400" hight="300" />
+<img src="dash-media/image139.png" width="200" hight="100" />
 
 χ<sup>2</sup> for the integrated intensities
 
