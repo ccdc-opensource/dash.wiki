@@ -4,7 +4,7 @@
 
 Figures of merit for the Pawley fit to the profile:
 
-<img src="dash-media/image136.png" />
+<img src="dash-media/image136.png" width="400" hight="300" />
 <p align="left">
   <img src="dash-media/image136.png"  width="400" hight="300">
   </p>
