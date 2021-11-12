@@ -19,15 +19,25 @@ This will create a directory called dash on your disk.
 
 ### CMake Configuration
 
-The following powershell snippet will configure the build to:
-* use Visual Studio 2019 libraries
-* Use the fortran compiler in its default location
-* build 32-bit executables
-* use the `dash` directory as a location for the source code
-* use a `bld` directory as a location for the the generated solution and build products
-* install DASH under the `install` directory when selecting the INSTALL target
+The following **powershell** snippet will configure the build to:
+* Use Visual Studio 2019 libraries
+* Use the Intel Fortran Compiler in its default location
+* Build 32-bit executables
+* Use a copy of winteracter installed under a custom location (the default is C:\wint)
+* Use the `dash` directory as a location for the source code
+* Use a `bld` directory as a location for the the generated solution and build products
+* Install DASH under the `install` directory when selecting the INSTALL target
 
-`& "C:\Program Files\CMake\bin\cmake.exe" -G "Visual Studio 16 2019" -A Win32 -S dash -B bld '-DCMAKE_Fortran_COMPILER=C:/Program Files (x86)/IntelSWTools/compilers_and_libraries/windows/bin/intel64_ia32/ifort.exe' -DCMAKE_INSTALL_PREFIX=install`
+```powershell
+& "C:\Program Files\CMake\bin\cmake.exe" `
+    -G "Visual Studio 16 2019" `
+    -A Win32 `
+    -S dash -B bld `
+    -DWINTERACTER_ROOT=C:\winteracter\winteracter-14.10d `
+    '-DCMAKE_Fortran_COMPILER=C:/Program Files (x86)/IntelSWTools/compilers_and_libraries/windows/bin/intel64_ia32/ifort.exe' `
+    -DCMAKE_INSTALL_PREFIX=install
+
+```
 
 ### Building from the command line
 
