@@ -5,6 +5,7 @@
 * Intel Fortran Compiler
 * CMake
 * While DASH source is under the MIT Licence, building DASH currently requires a [Winteracter](http://www.winteracter.com/) Licence.
+* Building the installer requires installing wix. We recommend using chocolatey to install the [wixtoolset](https://community.chocolatey.org/packages/wixtoolset) package.
 
 ## Building commands
 
