@@ -1,4 +1,4 @@
-The following instructions are a manual equivalent of how we at CCDC provision the build machine that generates the DASH installers.
+In order to build DASH, your system must meet some requirements. The following instructions are a manual equivalent of how we at CCDC provision the build machine that generates the DASH installers.
 
 # Windows
 
