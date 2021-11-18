@@ -36,4 +36,5 @@
 
 # Developing DASH
 
+* [Provisioning-a-build-machine](https://github.com/ccdc-opensource/dash/wiki/Provisioning-a-build-machine)
 * [Building DASH](https://github.com/ccdc-opensource/dash/wiki/Building-DASH)
