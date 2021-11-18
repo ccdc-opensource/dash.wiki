@@ -19,7 +19,7 @@ You should first install the Intel oneAPI [Base Toolkit package](https://www.int
 
 At CCDC, we use the **online** installer and only install the GDB debugger and VTune components, thus saving gigabytes of space on tools we do not require.
 
-You can run the online installer executable and follow the graphical interface or use the installer 'silent more' to install what's required. The command we use roughly looks like this. Please consult the oneAPI documentation for more details as the instructions here might become stale.
+You can run the online installer executable and follow the graphical interface or use the installer 'silent mode' to install what's required. The command we use roughly looks like this. Please consult the oneAPI documentation for more details as the instructions here might become stale.
 
 `w_BaseKit_p_2021.4.0.3421.exe --silent --remove-extracted-files yes --a --silent --eula=accept --components=intel.oneapi.win.dpcpp_debugger:intel.oneapi.win.vtune --intel-sw-improvement-program-consent=no`
 
@@ -27,7 +27,7 @@ Once the Base Toolkit is installed, you need to install the oneAPI [HPC Toolkit]
 
 At CCDC, we use the **online** installer and only install the Fortran compiler component. The other components are not required for building DASH.
 
-You can run the online installer executable and follow the graphical interface or use the installer 'silent more' to install what's required. The command we use roughly looks like this. Please consult the oneAPI documentation for more details.
+You can run the online installer executable and follow the graphical interface or use the installer 'silent mode' to install what's required. The command we use roughly looks like this. Please consult the oneAPI documentation for more details.
 
 `w_HPCKit_p_2021.4.0.3340.exe --silent --remove-extracted-files yes --a --silent --eula=accept --components=intel.oneapi.win.ifort-compiler --intel-sw-improvement-program-consent=no`
 
