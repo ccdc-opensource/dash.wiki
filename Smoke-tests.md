@@ -6,7 +6,7 @@ In the absence of unit and automated test, this manual procedure is a relatively
 
 |    | Step | Expected Result |
 |----|------|-----------------|
-| a) | Download dash-testdata.zip and extract it to a new directory on your computer. | - |
+| a) | Download [dash-testdata.zip](smoke-test-data/dash-testdata.zip) and extract it to a new directory on your computer. | - |
 | b) | Start DASH. | You will be presented with the Wizard page. The default option selected is View data / determine peak positions. |
 | c) | Click Next. | The wizard advances to the page for selecting a diffraction data file. |
 
