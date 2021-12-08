@@ -24,7 +24,7 @@ A. Boultif, D. Louër, J. Appl. Cryst., 24, 987-993, 1991
 
 # Is it possible to refine (preferably with constraints) the bond distances and angles of the molecule I am using?
 
-Yes, it is possible to refine bond distances and angles during simulated annealing by manually editing the Z-matrix file (see the Z-matrix format Appendix for more details). Please note: DASH will also allow this during the additional Rietveld step.​
+Yes, it is possible to refine bond distances and angles during simulated annealing by manually editing the Z-matrix file (see the [Z-matrix format Appendix](https://github.com/ccdc-opensource/dash/wiki/ZMatrixFormat) for more details). Please note: DASH will also allow this during the additional Rietveld step.​
 
 # Why am I having problems with the RIETAN-FP output format from DASH?
 
