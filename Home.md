@@ -1,3 +1,5 @@
+* [Frequently Asked Questions](https://github.com/ccdc-opensource/dash/wiki/Frequently-Asked-Questions)
+
 # DASH Manual Pages
 
 * [Introduction](https://github.com/ccdc-opensource/dash/wiki/Introduction)
