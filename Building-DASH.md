@@ -33,7 +33,7 @@ call "C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
     -B bld ^
     -DWINTERACTER_ROOT=C:\winteracter\winteracter-14.10d ^
     -DCMAKE_BUILD_TYPE=Release ^
-    -DCMAKE_Fortran_COMPILER="C:/Program Files (x86)/Intel/oneAPI/compiler/2021.4.0/windows/bin/intel64/ifort.exe" ^
+    -DCMAKE_Fortran_COMPILER="C:/Program Files (x86)/Intel/oneAPI/compiler/latest/windows/bin/intel64/ifort.exe" ^
     -DCMAKE_INSTALL_PREFIX=install
 ```
 
@@ -68,7 +68,7 @@ call "C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
 
 ## Debugging DASH in Visual Studio
 
-**Note**: the 2021.4.0 version of Intel oneAPI has a [bug](https://gitlab.kitware.com/cmake/cmake/-/issues/22773) that prevents this procedure from working correctly. Intel have suggested that a bug fix is incoming in December 2021.
+**Note**: the 2021.4.0 version of Intel oneAPI has a [bug](https://gitlab.kitware.com/cmake/cmake/-/issues/22773) that prevents this procedure from working correctly. Intel have fixed this with version 2022.1.0.
 
 Instead of using the Ninja CMake Generator, you need to use the "Visual Studio 16 2019" one like this:
 
@@ -80,7 +80,7 @@ call "C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
     -S dash ^
     -B bld-vs ^
     -DWINTERACTER_ROOT=C:\winteracter\winteracter-14.10d ^
-    -DCMAKE_Fortran_COMPILER="C:/Program Files (x86)/Intel/oneAPI/compiler/2021.4.0/windows/bin/intel64/ifort.exe" ^
+    -DCMAKE_Fortran_COMPILER="C:/Program Files (x86)/Intel/oneAPI/compiler/latest/windows/bin/intel64/ifort.exe" ^
     -DCMAKE_INSTALL_PREFIX=install
 ```
 
