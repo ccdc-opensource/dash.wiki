@@ -1,3 +1,6 @@
+# How do I install DASH?
+
+DASH runs under Windows 10 and 11. To install it go to https://github.com/ccdc-opensource/dash/releases and download and run the latest release installer.
 
 # How should I reference DASH?
 
